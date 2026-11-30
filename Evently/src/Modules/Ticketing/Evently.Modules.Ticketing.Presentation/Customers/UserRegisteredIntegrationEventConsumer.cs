@@ -1,8 +1,6 @@
-﻿using System.Data;
-using Evently.Common.Application.Exceptions;
+﻿using Evently.Common.Application.Exceptions;
 using Evently.Common.Domain;
 using Evently.Modules.Ticketing.Application.Customers.CreateCustomer;
-using Evently.Modules.Ticketing.Domain.Customers;
 using Evently.Modules.Users.IntegrationEvents;
 using MassTransit;
 using MediatR;

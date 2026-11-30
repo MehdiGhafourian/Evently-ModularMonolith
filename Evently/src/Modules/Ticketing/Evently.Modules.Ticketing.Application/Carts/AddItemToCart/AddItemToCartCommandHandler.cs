@@ -26,7 +26,7 @@ internal sealed class AddItemToCartCommandHandler(
 
         if (ticketType is null)
         {
-            return Result.Failure(TicketTypeError.NotFound(request.TicketTypeId));
+            return Result.Failure(TicketTypeErrors.NotFound(request.TicketTypeId));
         }
 
         // 3. Add item to cart
