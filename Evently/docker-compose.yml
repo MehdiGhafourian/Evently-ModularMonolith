@@ -9,6 +9,9 @@ services:
   evently.database:
     image: postgres:17.5
 
+  evently.identity:
+    image: quay.io/keycloak/keycloak:26.2
+
   evently.seq:
     image: datalust/seq:2026
     container_name: Evently.Seq

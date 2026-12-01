@@ -10,6 +10,19 @@ services:
      ports:
        - "5432:5432"
 
+   evently.identity:
+     container_name: Evently.Identity
+     command: start-dev --import-realm
+     environment:
+       - KC_HEALTH_ENABLED=true
+       - KEYCLOAK_ADMIN=admin
+       - KEYCLOAK_ADMIN_PASSWORD=admin
+     ports:
+       - 18080:8080
+     volumes:
+       - ./.containers/identity:/opt/keycloak/data
+       - ./.files:/opt/keycloak/data/import
+
    evently.api:
      environment:
        - ASPNETCORE_ENVIRONMENT=Development
