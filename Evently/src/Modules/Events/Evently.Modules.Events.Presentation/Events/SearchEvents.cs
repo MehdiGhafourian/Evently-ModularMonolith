@@ -21,6 +21,7 @@ internal sealed class SearchEvents : IEndpoint
 
                 return result.Match(Results.Ok, ApiResults.Problem);
             })
+            .RequireAuthorization()
             .WithTags(Tags.Events);
     }
 }
