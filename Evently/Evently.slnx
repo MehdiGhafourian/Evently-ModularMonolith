@@ -10,6 +10,13 @@
     <Project Path="src/Common/Evently.Common.Presentation/Evently.Common.Presentation.csproj" Id="009d61b5-d340-4b02-a342-6b7c71340987" />
   </Folder>
   <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Attendance/">
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Application/Evently.Modules.Attendance.Application.csproj" Id="bfee30b9-3db2-453b-aec3-fd42635caa3a" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Domain/Evently.Modules.Attendance.Domain.csproj" Id="fcaa29e7-eb71-4dd6-90f0-ea8b2c187072" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.InfraStructure/Evently.Modules.Attendance.InfraStructure.csproj" Id="f7cc5ab3-4aee-47b5-8e12-d2be1f058357" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.IntegrationEvents/Evently.Modules.Attendance.IntegrationEvents.csproj" Id="6c83d8d9-157c-4b9a-a402-4592fb51362c" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Presentation/Evently.Modules.Attendance.Presentation.csproj" Id="4ea98fb8-2cb8-49fc-b8ab-1711e80ee004" />
+  </Folder>
   <Folder Name="/src/Modules/Events/">
     <Project Path="src/Modules/Events/Evently.Modules.Events.Application/Evently.Modules.Events.Application.csproj" Id="a2501066-f3bb-430e-9e70-0bfe41b6e745" />
     <Project Path="src/Modules/Events/Evently.Modules.Events.Domain/Evently.Modules.Events.Domain.csproj" Id="82ab6b4d-a1f4-4290-b44d-4a6fd65b4a06" />
