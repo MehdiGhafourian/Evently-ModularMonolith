@@ -23,7 +23,7 @@ public sealed class Event : Entity
     public static Event Create(
         Guid id, string title, string description, string location, DateTime startsAtUtc, DateTime? endsAtUtc)
     {
-        var @event =  new Event
+        var @event = new Event
         {
             Id = id,
             Title = title,

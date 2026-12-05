@@ -6,7 +6,7 @@ using Evently.Modules.Attendance.Domain.Events;
 namespace Evently.Modules.Attendance.Application.Events.CreateEvent;
 
 internal sealed class CreateEventCommandHandler(IEventRepository eventRepository, IUnitOfWork unitOfWork)
-: ICommandHandler<CreateEventCommand>
+    : ICommandHandler<CreateEventCommand>
 {
     public async Task<Result> Handle(CreateEventCommand request, CancellationToken cancellationToken)
     {

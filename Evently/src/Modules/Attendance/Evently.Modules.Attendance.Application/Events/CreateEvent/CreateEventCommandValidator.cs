@@ -11,6 +11,6 @@ internal sealed class CreateEventCommandValidator : AbstractValidator<CreateEven
         RuleFor(c => c.Description).NotEmpty();
         RuleFor(c => c.Location).NotEmpty();
         RuleFor(c => c.StartsAtUtc).NotEmpty();
-        RuleFor(c=>c.EndAtUtc).Must((cmd, endsAt) => endsAt > cmd.StartsAtUtc).When(cmd => cmd.EndAtUtc.HasValue);
+        RuleFor(c => c.EndAtUtc).Must((cmd, endsAt) => endsAt > cmd.StartsAtUtc).When(cmd => cmd.EndAtUtc.HasValue);
     }
 }

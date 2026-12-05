@@ -11,22 +11,24 @@
   </Folder>
   <Folder Name="/src/Modules/" />
   <Folder Name="/src/Modules/Attendance/">
-    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Application/Evently.Modules.Attendance.Application.csproj" Id="bfee30b9-3db2-453b-aec3-fd42635caa3a" />
-    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Domain/Evently.Modules.Attendance.Domain.csproj" Id="fcaa29e7-eb71-4dd6-90f0-ea8b2c187072" />
-    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.InfraStructure/Evently.Modules.Attendance.InfraStructure.csproj" Id="f7cc5ab3-4aee-47b5-8e12-d2be1f058357" />
-    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.IntegrationEvents/Evently.Modules.Attendance.IntegrationEvents.csproj" Id="6c83d8d9-157c-4b9a-a402-4592fb51362c" />
-    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Presentation/Evently.Modules.Attendance.Presentation.csproj" Id="4ea98fb8-2cb8-49fc-b8ab-1711e80ee004" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Application/Evently.Modules.Attendance.Application.csproj" Id="8c772733-100d-42a5-a364-ee0ccdd09dad" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Domain/Evently.Modules.Attendance.Domain.csproj" Id="ac81ab6f-0653-4f86-9f78-95fa1d78210a" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.InfraStructure/Evently.Modules.Attendance.InfraStructure.csproj" DisplayName="Evently.Modules.Attendance.Infrastructure" Id="4cd9fd09-2e89-41ef-bc0a-8b2a35bcf7fc" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.IntegrationEvents/Evently.Modules.Attendance.IntegrationEvents.csproj" Id="2a1ac146-32ba-4d55-b291-bf9a9c0deac8" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Presentation/Evently.Modules.Attendance.Presentation.csproj" Id="bd4b3f60-09ae-43de-a6e3-a4cc991141b9" />
   </Folder>
   <Folder Name="/src/Modules/Events/">
     <Project Path="src/Modules/Events/Evently.Modules.Events.Application/Evently.Modules.Events.Application.csproj" Id="a2501066-f3bb-430e-9e70-0bfe41b6e745" />
     <Project Path="src/Modules/Events/Evently.Modules.Events.Domain/Evently.Modules.Events.Domain.csproj" Id="82ab6b4d-a1f4-4290-b44d-4a6fd65b4a06" />
     <Project Path="src/Modules/Events/Evently.Modules.Events.Infrastructure/Evently.Modules.Events.Infrastructure.csproj" Id="e6356f94-89d0-43e1-a63a-fde4d6ca9bbc" />
+    <Project Path="src/Modules/Events/Evently.Modules.Events.IntegrationEvents/Evently.Modules.Events.IntegrationEvents.csproj" Id="94c2ea9a-951d-466f-8240-515bdbecb27a" />
     <Project Path="src/Modules/Events/Evently.Modules.Events.Presentation/Evently.Modules.Events.Presentation.csproj" Id="9cf95d87-4fd9-4ccd-bd76-7270d6f331f6" />
   </Folder>
   <Folder Name="/src/Modules/Ticketing/">
     <Project Path="src/Modules/Ticketing/Evently.Modules.Ticketing.Application/Evently.Modules.Ticketing.Application.csproj" Id="04e98ad4-8aee-433d-859e-ad9c5b0cd19c" />
     <Project Path="src/Modules/Ticketing/Evently.Modules.Ticketing.Domain/Evently.Modules.Ticketing.Domain.csproj" Id="9e027c6d-7442-4166-9b60-31adc7d53eb9" />
     <Project Path="src/Modules/Ticketing/Evently.Modules.Ticketing.Infrastructure/Evently.Modules.Ticketing.Infrastructure.csproj" Id="20ed8031-7696-46d7-a082-9aba0c1f128e" />
+    <Project Path="src/Modules/Ticketing/Evently.Modules.Ticketing.IntegrationEvents/Evently.Modules.Ticketing.IntegrationEvents.csproj" Id="a609bc81-1f28-470a-b411-b4739c43997a" />
     <Project Path="src/Modules/Ticketing/Evently.Modules.Ticketing.Presentation/Evently.Modules.Ticketing.Presentation.csproj" Id="64566a1f-c78f-4fec-94fc-f6c128c714c3" />
   </Folder>
   <Folder Name="/src/Modules/Users/">

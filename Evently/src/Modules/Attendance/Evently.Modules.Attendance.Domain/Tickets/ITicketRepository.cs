@@ -1,4 +1,6 @@
-﻿namespace Evently.Modules.Attendance.Domain.Tickets;
+﻿using System.Net.Sockets;
+
+namespace Evently.Modules.Attendance.Domain.Tickets;
 
 public interface ITicketRepository
 {
