@@ -13,7 +13,7 @@
   <Folder Name="/src/Modules/Attendance/">
     <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Application/Evently.Modules.Attendance.Application.csproj" Id="8c772733-100d-42a5-a364-ee0ccdd09dad" />
     <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Domain/Evently.Modules.Attendance.Domain.csproj" Id="ac81ab6f-0653-4f86-9f78-95fa1d78210a" />
-    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.InfraStructure/Evently.Modules.Attendance.InfraStructure.csproj" DisplayName="Evently.Modules.Attendance.Infrastructure" Id="4cd9fd09-2e89-41ef-bc0a-8b2a35bcf7fc" />
+    <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.InfraStructure/Evently.Modules.Attendance.InfraStructure.csproj" Id="4cd9fd09-2e89-41ef-bc0a-8b2a35bcf7fc" />
     <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.IntegrationEvents/Evently.Modules.Attendance.IntegrationEvents.csproj" Id="2a1ac146-32ba-4d55-b291-bf9a9c0deac8" />
     <Project Path="src/Modules/Attendance/Evently.Modules.Attendance.Presentation/Evently.Modules.Attendance.Presentation.csproj" Id="bd4b3f60-09ae-43de-a6e3-a4cc991141b9" />
   </Folder>
@@ -37,6 +37,10 @@
     <Project Path="src/Modules/Users/Evently.Modules.Users.IntegrationEvents/Evently.Modules.Users.IntegrationEvents.csproj" Id="4fa90e20-b38a-4d61-9772-34ea25c97434" />
     <Project Path="src/Modules/Users/Evently.Modules.Users.Presentation/Evently.Modules.Users.Presentation.csproj" Id="f13ced48-5413-4421-9c94-97ae8460f861" />
     <Project Path="src/Modules/Users/Evently.Modules.Uses.Infrastructure/Evently.Modules.Users.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Evently.ArchitectureTests/Evently.ArchitectureTests.csproj" Id="ced1bc32-1eaf-4ab7-8bbb-c56f6f6d6853" />
+    <Project Path="test/Evently.Modules.Users.ArchitectureTests/Evently.Modules.Users.ArchitectureTests.csproj" Id="cb135d82-15ba-4cd3-b587-3e48c7d1d635" />
   </Folder>
   <Project Path="docker-compose.dcproj">
     <Build />
