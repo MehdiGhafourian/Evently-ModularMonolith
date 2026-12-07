@@ -26,6 +26,8 @@ builder.Services.AddSwaggerGen(options =>
     options.CustomSchemaIds(t => t.FullName?.Replace("+", "."));
 });
 
+builder.Configuration.AddModuleConfiguration(["events", "users", "ticketing", "attendance"]);
+
 builder.Services.AddApplication([
     Evently.Modules.Events.Application.AssemblyReference.Assembly,
     Evently.Modules.Users.Application.AssemblyReference.Assembly,
@@ -34,23 +36,23 @@ builder.Services.AddApplication([
 
 string databaseConnectionString = builder.Configuration.GetConnectionString("Database")!;
 string redisConnectionString = builder.Configuration.GetConnectionString("Cache")!;
+
+
+builder.Services.AddEventsModule(builder.Configuration);
+builder.Services.AddUsersModule(builder.Configuration);
+builder.Services.AddTicketingModule(builder.Configuration);
+builder.Services.AddAttendanceModule(builder.Configuration);
+
 builder.Services.AddInfrastructure(
     [TicketingModule.ConfigureConsumers],
     databaseConnectionString,
     redisConnectionString);
-
-builder.Configuration.AddModuleConfiguration(["events", "users", "ticketing", "attendance"]);
-
 
 builder.Services.AddHealthChecks()
     .AddNpgSql(databaseConnectionString)
     .AddRedis(redisConnectionString)
     .AddUrlGroup(new Uri(builder.Configuration.GetValue<string>("KeyCloak:HealthUrl")!), HttpMethod.Get, "keycloak");
 
-builder.Services.AddEventsModule(builder.Configuration);
-builder.Services.AddUsersModule(builder.Configuration);
-builder.Services.AddTicketingModule(builder.Configuration);
-builder.Services.AddAttendanceModule(builder.Configuration);
 
 WebApplication app = builder.Build();
 
@@ -63,9 +65,8 @@ if (app.Environment.IsDevelopment())
     app.ApplyMigrations();
 }
 
-app.UseHttpsRedirection();
+//app.UseHttpsRedirection();
 
-app.MapEndpoints();
 
 app.MapHealthChecks("health", new HealthCheckOptions
 {
@@ -79,6 +80,8 @@ app.UseExceptionHandler();
 app.UseAuthentication();
 
 app.UseAuthorization();
+
+app.MapEndpoints();
 
 app.Run();
 
