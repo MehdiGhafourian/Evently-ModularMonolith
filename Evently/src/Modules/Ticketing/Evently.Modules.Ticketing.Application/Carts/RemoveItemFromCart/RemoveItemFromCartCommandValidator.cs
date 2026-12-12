@@ -2,7 +2,7 @@
 
 namespace Evently.Modules.Ticketing.Application.Carts.RemoveItemFromCart;
 
-public class RemoveItemFromCartCommandValidator : AbstractValidator<RemoveItemFromCartCommand>
+internal sealed class RemoveItemFromCartCommandValidator : AbstractValidator<RemoveItemFromCartCommand>
 {
     public RemoveItemFromCartCommandValidator()
     {

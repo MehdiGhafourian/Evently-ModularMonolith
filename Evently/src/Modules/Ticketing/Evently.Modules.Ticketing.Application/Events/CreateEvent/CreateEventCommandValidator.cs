@@ -2,7 +2,7 @@
 
 namespace Evently.Modules.Ticketing.Application.Events.CreateEvent;
 
-public class CreateEventCommandValidator : AbstractValidator<CreateEventCommand>
+internal sealed class CreateEventCommandValidator : AbstractValidator<CreateEventCommand>
 {
     public CreateEventCommandValidator()
     {

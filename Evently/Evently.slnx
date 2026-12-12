@@ -40,6 +40,7 @@
   </Folder>
   <Folder Name="/test/">
     <Project Path="test/Evently.ArchitectureTests/Evently.ArchitectureTests.csproj" Id="ced1bc32-1eaf-4ab7-8bbb-c56f6f6d6853" />
+    <Project Path="test/Evently.Modules.Ticketing.ArchitectureTests/Evently.Modules.Ticketing.ArchitectureTests.csproj" Id="23ac5f68-9d39-4674-8fbc-2e598054721b" />
     <Project Path="test/Evently.Modules.Users.ArchitectureTests/Evently.Modules.Users.ArchitectureTests.csproj" Id="cb135d82-15ba-4cd3-b587-3e48c7d1d635" />
   </Folder>
   <Project Path="docker-compose.dcproj">

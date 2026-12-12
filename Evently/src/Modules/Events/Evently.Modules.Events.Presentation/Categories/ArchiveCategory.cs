@@ -18,6 +18,8 @@ internal sealed class ArchiveCategory : IEndpoint
             Result result = await sender.Send(new ArchiveCategoryCommand(id));
 
             return result.Match(() => Results.Ok(), ApiResults.Problem);
-        }).WithTags(Tags.Categories);
+        })
+            .RequireAuthorization(Permissions.ModifyCategories)
+            .WithTags(Tags.Categories);
     }
 }

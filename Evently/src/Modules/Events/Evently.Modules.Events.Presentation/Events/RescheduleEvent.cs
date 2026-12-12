@@ -19,7 +19,7 @@ internal sealed class RescheduleEvent : IEndpoint
                     await sender.Send(new RescheduleEventCommand(id, request.StartsAtUtc, request.EndsAtUtc));
 
                 return result.Match(Results.NoContent, ApiResults.Problem);
-            })
+            }).RequireAuthorization(Permissions.ModifyEvents)
             .WithTags(Tags.Events);
     }
 

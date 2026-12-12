@@ -1,4 +1,5 @@
-﻿using Evently.Common.Application.Cashing;
+﻿using Dapper;
+using Evently.Common.Application.Cashing;
 using Evently.Common.Application.Clock;
 using Evently.Common.Application.Data;
 using Evently.Common.Application.EventBus;
@@ -39,6 +40,8 @@ public static class InfrastructureConfiguration
         services.TryAddSingleton<InsertOutboxMessagesInterceptor>();
 
         services.TryAddSingleton<IDateTimeProvider, DateTimeProvider>();
+
+        SqlMapper.AddTypeHandler(new GenericArrayHandler<string>());
 
         services.AddQuartz();
 

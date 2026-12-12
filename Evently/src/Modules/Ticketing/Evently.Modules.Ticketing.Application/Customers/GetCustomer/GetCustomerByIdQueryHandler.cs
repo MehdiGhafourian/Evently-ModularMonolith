@@ -7,7 +7,7 @@ using Evently.Modules.Ticketing.Domain.Customers;
 
 namespace Evently.Modules.Ticketing.Application.Customers.GetCustomer;
 
-public class GetCustomerByIdQueryHandler(IDbConnectionFactory dbConnectionFactory) : IQueryHandler<GetCustomerQuery, CustomerResponse>
+internal sealed class GetCustomerByIdQueryHandler(IDbConnectionFactory dbConnectionFactory) : IQueryHandler<GetCustomerQuery, CustomerResponse>
 {
     public async Task<Result<CustomerResponse>> Handle(GetCustomerQuery request, CancellationToken cancellationToken)
     {
