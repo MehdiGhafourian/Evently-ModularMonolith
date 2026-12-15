@@ -6,13 +6,13 @@ public sealed class OrderCreatedIntegrationEvent : IntegrationEvent
 {
     public OrderCreatedIntegrationEvent(
         Guid id,
-        DateTime occuredOnUtc,
+        DateTime occurredOnUtc,
         Guid orderId,
         Guid customerId,
         decimal totalPrice,
         DateTime createdAtUtc,
         List<OrderItemModel> orderItems)
-        : base(id, occuredOnUtc)
+        : base(id, occurredOnUtc)
     {
         OrderId = orderId;
         CustomerId = customerId;

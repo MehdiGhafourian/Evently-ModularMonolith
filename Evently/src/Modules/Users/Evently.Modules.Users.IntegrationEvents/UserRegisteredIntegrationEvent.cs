@@ -6,11 +6,11 @@ public sealed class UserRegisteredIntegrationEvent : IntegrationEvent
 {
     public UserRegisteredIntegrationEvent(
         Guid id, 
-        DateTime occuredOnUtc, 
+        DateTime occurredOnUtc, 
         Guid userId, 
         string email, 
         string firstName, 
-        string lastName) : base(id, occuredOnUtc)
+        string lastName) : base(id, occurredOnUtc)
     {
         UserId = userId;
         Email = email;

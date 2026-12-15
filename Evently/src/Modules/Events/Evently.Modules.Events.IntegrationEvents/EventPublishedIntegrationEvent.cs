@@ -7,14 +7,14 @@ public sealed class EventPublishedIntegrationEvent : IntegrationEvent
 {
     public EventPublishedIntegrationEvent(
         Guid id,
-        DateTime occuredOnUtc,
+        DateTime occurredOnUtc,
         Guid eventId,
         string title,
         string description,
         string location,
         DateTime startsAtUtc,
         DateTime? endsAtUtc,
-        List<TicketTypeModel> ticketTypes) : base(id, occuredOnUtc)
+        List<TicketTypeModel> ticketTypes) : base(id, occurredOnUtc)
     {
         EventId = eventId;
         Title = title;

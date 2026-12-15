@@ -6,9 +6,9 @@ public sealed class TicketTypePriceChangedIntegrationEvent : IntegrationEvent
 {
     public TicketTypePriceChangedIntegrationEvent(
         Guid id,
-        DateTime occuredOnUtc,
+        DateTime occurredOnUtc,
         Guid ticketTypeId,
-        decimal price) : base(id, occuredOnUtc)
+        decimal price) : base(id, occurredOnUtc)
     {
         TicketTypeId = ticketTypeId;
         Price = price;

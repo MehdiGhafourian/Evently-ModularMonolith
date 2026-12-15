@@ -93,7 +93,7 @@ namespace Evently.Modules.Attendance.InfraStructure.Database.Migrations
                         .HasColumnType("text")
                         .HasColumnName("error");
 
-                    b.Property<DateTime>("OccuredOnUtc")
+                    b.Property<DateTime>("OccurredOnUtc")
                         .HasColumnType("timestamp with time zone")
                         .HasColumnName("occured_on_utc");
 

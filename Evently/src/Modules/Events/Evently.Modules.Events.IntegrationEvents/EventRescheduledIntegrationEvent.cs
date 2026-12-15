@@ -6,10 +6,10 @@ public sealed class EventRescheduledIntegrationEvent : IntegrationEvent
 {
     public EventRescheduledIntegrationEvent(
         Guid id,
-        DateTime occuredOnUtc,
+        DateTime occurredOnUtc,
         Guid eventId,
         DateTime startsAtUtc,
-        DateTime? endsAtUtc) : base(id, occuredOnUtc)
+        DateTime? endsAtUtc) : base(id, occurredOnUtc)
     {
         EventId = eventId;
         StartsAtUtc = startsAtUtc;
