@@ -46,6 +46,6 @@ public sealed class TicketType : Entity
 
         Price = price;
         
-        Raise(new TicketTypePriceChangeDomainEvent(Id, Price));
+        Raise(new TicketTypePriceChangedDomainEvent(Id, Price));
     }
 }
