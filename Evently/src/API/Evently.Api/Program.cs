@@ -43,6 +43,7 @@ builder.Services.AddAttendanceModule(builder.Configuration);
 
 builder.Services.AddInfrastructure(
     [
+        EventsModule.ConfigureConsumers(redisConnectionString),
         TicketingModule.ConfigureConsumers,
         AttendanceModule.ConfigureConsumers
     ],
