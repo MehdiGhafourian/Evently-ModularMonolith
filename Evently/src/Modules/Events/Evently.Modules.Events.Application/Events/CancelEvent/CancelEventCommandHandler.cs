@@ -6,7 +6,7 @@ using Evently.Modules.Events.Domain.Events;
 
 namespace Evently.Modules.Events.Application.Events.CancelEvent;
 
-public class CancelEventCommandHandler(IDateTimeProvider dateTimeProvider, IEventRepository eventRepository, IUnitOfWork unitOfWork)
+internal sealed class CancelEventCommandHandler(IDateTimeProvider dateTimeProvider, IEventRepository eventRepository, IUnitOfWork unitOfWork)
     : ICommandHandler<CancelEventCommand>
 {
     public async Task<Result> Handle(CancelEventCommand request, CancellationToken cancellationToken)

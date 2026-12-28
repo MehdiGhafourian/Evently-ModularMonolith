@@ -7,7 +7,7 @@ using Evently.Modules.Events.Application.TicketTypes.GetTicketType;
 
 namespace Evently.Modules.Events.Application.TicketTypes.GetTicketTypes;
 
-public class GetTicketTypesQueryHandler(IDbConnectionFactory dbConnectionFactory) : IQueryHandler<GetTicketTypesQuery, IReadOnlyCollection<TicketTypeResponse>>
+internal sealed class GetTicketTypesQueryHandler(IDbConnectionFactory dbConnectionFactory) : IQueryHandler<GetTicketTypesQuery, IReadOnlyCollection<TicketTypeResponse>>
 {
     public async Task<Result<IReadOnlyCollection<TicketTypeResponse>>> Handle(GetTicketTypesQuery request, CancellationToken cancellationToken)
     {
