@@ -38,12 +38,16 @@
     <Project Path="src/Modules/Users/Evently.Modules.Users.Presentation/Evently.Modules.Users.Presentation.csproj" Id="f13ced48-5413-4421-9c94-97ae8460f861" />
     <Project Path="src/Modules/Users/Evently.Modules.Uses.Infrastructure/Evently.Modules.Users.Infrastructure.csproj" />
   </Folder>
-  <Folder Name="/test/">
-    <Project Path="test/Evently.ArchitectureTests/Evently.ArchitectureTests.csproj" Id="ced1bc32-1eaf-4ab7-8bbb-c56f6f6d6853" />
-    <Project Path="test/Evently.Modules.Attendance.ArchitectureTests/Evently.Modules.Attendance.ArchitectureTests.csproj" Id="9e32329e-d2c4-4efd-8e64-ee4364eec61b" />
-    <Project Path="test/Evently.Modules.Events.ArchitectureTests/Evently.Modules.Events.ArchitectureTests.csproj" Id="2ce28336-784c-49a4-b621-d6087e9465e3" />
-    <Project Path="test/Evently.Modules.Ticketing.ArchitectureTests/Evently.Modules.Ticketing.ArchitectureTests.csproj" Id="23ac5f68-9d39-4674-8fbc-2e598054721b" />
-    <Project Path="test/Evently.Modules.Users.ArchitectureTests/Evently.Modules.Users.ArchitectureTests.csproj" Id="cb135d82-15ba-4cd3-b587-3e48c7d1d635" />
+  <Folder Name="/test/" />
+  <Folder Name="/test/ArchitectureTests/">
+    <Project Path="test/ArchitectureTests/Evently.ArchitectureTests/Evently.ArchitectureTests.csproj" />
+    <Project Path="test/ArchitectureTests/Evently.Modules.Attendance.ArchitectureTests/Evently.Modules.Attendance.ArchitectureTests.csproj" />
+    <Project Path="test/ArchitectureTests/Evently.Modules.Events.ArchitectureTests/Evently.Modules.Events.ArchitectureTests.csproj" />
+    <Project Path="test/ArchitectureTests/Evently.Modules.Ticketing.ArchitectureTests/Evently.Modules.Ticketing.ArchitectureTests.csproj" />
+    <Project Path="test/ArchitectureTests/Evently.Modules.Users.ArchitectureTests/Evently.Modules.Users.ArchitectureTests.csproj" />
+  </Folder>
+  <Folder Name="/test/UnitTests/">
+    <Project Path="test/UnitTests/Evently.Modules.Events.UnitTests/Evently.Modules.Events.UnitTests.csproj" Id="c34c48ba-9213-4427-9901-7a5becc2caaa" />
   </Folder>
   <Project Path="docker-compose.dcproj">
     <Build />
